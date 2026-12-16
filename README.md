@@ -3,6 +3,9 @@
 
 # GammaOS Next
 
+**Official website: [gammaos.net](https://gammaos.net)** (downloads, install guides and news for every GammaOS device)
+
+
 GammaOS Next is a highly customized Android firmware for handhelds, built on both **Android 13 / LineageOS 20** and **Android 14 / LineageOS 21** depending on device. It delivers a streamlined, performance-optimized experience with extensive tweaks to improve responsiveness, battery life, visual quality, and user control.
 
 ## Features
